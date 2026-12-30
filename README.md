@@ -23,3 +23,7 @@ This site exists to frame leadership experience, case highlights, and contact pa
 ---
 
 *Siyabonga P. Khumalo — Strategy Meets Execution.*
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
